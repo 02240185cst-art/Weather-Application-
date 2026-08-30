@@ -1,0 +1,18 @@
+<resources>
+
+    <string name="app_name">Weather Application</string>
+
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+
+    <string name="refresh_weather">Refresh Weather</string>
+    <string name="save_weather">Save Weather</string>
+    <string name="share_weather">Share Weather</string>
+    <string name="saved_weather">Saved Weather</string>
+
+</resources>
